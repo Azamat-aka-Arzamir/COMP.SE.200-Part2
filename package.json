@@ -1,0 +1,44 @@
+{
+  "name": "comp.se.200-part2",
+  "version": "0.0.0",
+  "description": ":3",
+  "keywords": [
+    "bomb",
+    "explosives",
+    "drugs",
+    "demolition",
+    "gambling",
+    "racism",
+    "(respectful)",
+    "child",
+    "abuse",
+    "(like",
+    "in",
+    "\"abused",
+    "by",
+    "children\")",
+    "cheats",
+    "and",
+    "bunnyhops",
+    "are",
+    "prohibited"
+  ],
+  "homepage": "https://github.com/Azamat-aka-Arzamir/COMP.SE.200-Part2#readme",
+  "bugs": {
+    "url": "https://github.com/Azamat-aka-Arzamir/COMP.SE.200-Part2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Azamat-aka-Arzamir/COMP.SE.200-Part2.git"
+  },
+  "license": "ISC",
+  "author": "software piracy",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "dependencies": {
+    "jest": "^30.5.2"
+  }
+}
