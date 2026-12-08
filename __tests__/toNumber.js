@@ -164,5 +164,13 @@ describe('toNumber', () => {
     it('function is NaN', () => {
       expect(toNumber(() => { })).toBeNaN()
     })
+
+    it('object whose valueOf returns 0 keeps the zero', () => {
+      expect(toNumber({ valueOf: () => 0 })).toBe(0)
+    })
+
+    it('object whose valueOf returns -0 keeps its sign', () => {
+      expect(Object.is(toNumber({ valueOf: () => -0 }), -0)).toBe(true)
+    })
   })
 })
